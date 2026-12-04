@@ -1,0 +1,19 @@
+# IP 检测站点及测试通道 -> Proxy
+# 来源：ippure.com 与 ip.net.coffee 前端实测调用（2026-12-05，Dawn 建，Qi 令）
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,net.coffee
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,ip.cn
+DOMAIN-SUFFIX,ipip.net
+DOMAIN-SUFFIX,ip138.com
+DOMAIN-SUFFIX,ipapi.co
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,123169.xyz
+DOMAIN-SUFFIX,999831.xyz
+DOMAIN,stun.chat.bilibili.com
+DOMAIN,stun.cloudflare.com
+DOMAIN,stun.hitv.com
+DOMAIN,stun.l.google.com
+DOMAIN,stun.miwifi.com
+IP-CIDR,1.1.1.1/32
